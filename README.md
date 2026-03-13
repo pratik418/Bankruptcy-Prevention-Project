@@ -109,22 +109,30 @@ Prediction + Probability
         ↓
 Result Displayed in Streamlit
 🚀 How to Run the Project
+
+
 1️⃣ Install dependencies
 pip install -r requirements.txt
+
 2️⃣ Train the model
 python src/train.py
 
 This generates:
-
 model/model.pkl
+
+
 3️⃣ Start Flask API
 python src/app.py
 
 API runs at:
 
 http://127.0.0.1:5000
+
+
 4️⃣ Run Streamlit UI
 streamlit run src/streamlit_app.py
+
+
 📈 Example Prediction Output
 Prediction Result
 
@@ -160,5 +168,6 @@ Implement risk visualization dashboards
 Use advanced ensemble models
 
 👨‍💻 Author
+Pratik Sidam
 
 Machine Learning Project for Bankruptcy Risk Prediction and Prevention.
